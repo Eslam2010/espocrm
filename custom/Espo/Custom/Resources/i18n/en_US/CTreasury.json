@@ -24,5 +24,8 @@
             "Active": "Active",
             "Inactive": "Inactive"
         }
+    },
+    "messages": {
+        "insufficientBalance": "رصيد {name} لا يكفي. الرصيد الحالي: {balance} {currency}"
     }
 }

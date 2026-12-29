@@ -1,0 +1,9 @@
+{
+    "treasurySync": {
+        "className": "Espo\\Custom\\Classes\\ConsoleCommands\\TreasurySync",
+        "listed": true,
+        "allowedFlags": [
+            "apply"
+        ]
+    }
+}

@@ -61,7 +61,7 @@
         "currentBalance": {
             "type": "currency",
             "isCustom": true,
-            "readOnlyAfterCreate": true
+            "readOnly": true
         }
     },
     "links": {
@@ -134,5 +134,5 @@
         }
     },
     "optimisticConcurrencyControl": false,
-    "transactionalSave": false
+    "transactionalSave": true
 }

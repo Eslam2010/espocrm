@@ -35,5 +35,8 @@
             "Approved": "Approved",
             "Cancelled": "Cancelled"
         }
+    },
+    "messages": {
+        "managedByExpense": "الحركة دي مرتبطة بمصروف وبتتسجل تلقائي. عدّل المصروف نفسه."
     }
 }

@@ -17,7 +17,10 @@
         },
         "relatedExpense": {
             "layout": null,
-            "selectPrimaryFilterName": null
+            "selectPrimaryFilterName": null,
+            "selectDisabled": true,
+            "unlinkDisabled": true,
+            "createDisabled": true
         }
     }
 }

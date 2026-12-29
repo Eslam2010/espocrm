@@ -178,5 +178,5 @@
         }
     },
     "optimisticConcurrencyControl": false,
-    "transactionalSave": false
+    "transactionalSave": true
 }

@@ -83,7 +83,8 @@
             "type": "link"
         },
         "treasury": {
-            "type": "link"
+            "type": "link",
+            "required": true
         }
     },
     "links": {
@@ -163,5 +164,5 @@
         }
     },
     "optimisticConcurrencyControl": false,
-    "transactionalSave": false
+    "transactionalSave": true
 }

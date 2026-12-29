@@ -8,11 +8,15 @@
     "relationshipPanels": {
         "treasury": {
             "layout": null,
-            "selectPrimaryFilterName": null
+            "selectPrimaryFilterName": null,
+            "selectDisabled": true,
+            "unlinkDisabled": true
         },
         "treasuryRecord": {
             "layout": null,
-            "selectPrimaryFilterName": null
+            "selectPrimaryFilterName": null,
+            "selectDisabled": true,
+            "unlinkDisabled": true
         }
     },
     "kanbanViewMode": false
