@@ -1,0 +1,59 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "expenseCategory"
+                },
+                {
+                    "name": "expenseDescription"
+                }
+            ],
+            [
+                {
+                    "name": "expenseCost"
+                },
+                {
+                    "name": "expenseDate"
+                },
+                {
+                    "name": "expenseNumber"
+                }
+            ],
+            [
+                {
+                    "name": "paymentMethod"
+                }
+            ],
+            [
+                {
+                    "name": "treasury"
+                },
+                {
+                    "name": "name"
+                }
+            ],
+            [
+                {
+                    "name": "nots"
+                }
+            ]
+        ],
+        "style": "default",
+        "noteStyle": "info",
+        "label": ""
+    },
+    {
+        "rows": [
+            [
+                false,
+                {
+                    "name": "streamUpdatedAt"
+                }
+            ]
+        ],
+        "style": "default",
+        "noteStyle": "info",
+        "label": ""
+    }
+]

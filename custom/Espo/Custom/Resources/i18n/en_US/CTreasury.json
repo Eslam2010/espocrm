@@ -1,0 +1,28 @@
+{
+    "fields": {
+        "treasuryCode": "كود الخزنة",
+        "balance": "الرصيد الافتتاحي",
+        "balanceCurrency": "الرصيد الافتتاحي (Currency)",
+        "balanceConverted": "الرصيد الافتتاحي (Converted)",
+        "description": "وصف او ملاحظات",
+        "status": "الحاله",
+        "treasury": "الخزنه",
+        "treasuryRecord": "الخزنه - treasury",
+        "currentBalance": "الرصيد الحالي",
+        "currentBalanceCurrency": "الرصيد الحالي (Currency)",
+        "currentBalanceConverted": "الرصيد الحالي (Converted)"
+    },
+    "links": {
+        "treasury": "الخزنه",
+        "treasuryRecord": "الخزنه - treasury"
+    },
+    "labels": {
+        "Create CTreasury": "Create الخزنه - Treasuries"
+    },
+    "options": {
+        "status": {
+            "Active": "Active",
+            "Inactive": "Inactive"
+        }
+    }
+}

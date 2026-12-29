@@ -1,0 +1,22 @@
+[
+    {
+        "name": "name",
+        "link": true
+    },
+    {
+        "name": "expenseCategory",
+        "width": 16
+    },
+    {
+        "name": "expenseCost",
+        "width": 16
+    },
+    {
+        "name": "paymentMethod",
+        "width": 16
+    },
+    {
+        "name": "treasury",
+        "width": 16
+    }
+]

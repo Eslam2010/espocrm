@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "categoryCode": "Category Code",
+        "expenseCategoryParent": "Expense Category Parent",
+        "expenseCategories": "Expense Categories",
+        "status": "Status",
+        "expenseCategory": "تصنيف المصروف"
+    },
+    "links": {
+        "expenseCategoryParent": "Expense Category Parent",
+        "expenseCategories": "Expense Categories",
+        "expenseCategory": "تصنيف المصروف"
+    },
+    "labels": {
+        "Create CExpenseCategory": "Create تصنيف المصروف - ExpenseCat"
+    },
+    "options": {
+        "status": {
+            "Active": "Active",
+            "Inactive": "Inactive"
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "controller": "controllers/record",
+    "boolFilterList": [
+        "onlyMy"
+    ],
+    "color": "#9dce14",
+    "iconClass": "fas fa-sack-dollar",
+    "relationshipPanels": {
+        "treasury": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "treasuryRecord": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        }
+    },
+    "kanbanViewMode": false
+}

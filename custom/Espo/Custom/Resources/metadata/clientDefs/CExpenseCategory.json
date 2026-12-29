@@ -1,0 +1,23 @@
+{
+    "controller": "controllers/record",
+    "boolFilterList": [
+        "onlyMy"
+    ],
+    "color": "#e56a6a",
+    "iconClass": "fas fa-circle-dollar-to-slot",
+    "kanbanViewMode": false,
+    "relationshipPanels": {
+        "expenseCategoryParent": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "expenseCategories": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "expenseCategory": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        }
+    }
+}

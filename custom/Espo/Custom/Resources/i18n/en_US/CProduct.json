@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "sku": "SKU / كود المنتج",
+        "barcode": "Barcode / الباركود",
+        "category": "Product Category / تصنيف المنتج",
+        "unit": "Unit / وحدة القياس"
+    },
+    "links": [],
+    "labels": {
+        "Create CProduct": "Create Product"
+    },
+    "options": {
+        "category": {
+            "Suspension System": "Suspension System",
+            "Brake System": "Brake System",
+            "Engine Parts": "Engine Parts",
+            "Drivetrain": "Drivetrain"
+        },
+        "unit": {
+            "Piece": "Piece",
+            "Set": "Set",
+            "Pair": "Pair",
+            "Box": "Box",
+            "Carton": "Carton"
+        }
+    }
+}

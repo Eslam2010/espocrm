@@ -1,0 +1,14 @@
+# Runtime data, uploads, DB credentials and keys (kept in shared/data on the server)
+/data/
+
+# Database dumps and archives
+*.sql
+*.sql.gz
+/*.zip
+
+# Local files
+.env
+.DS_Store
+/.idea/
+/.vscode/
+/.claude/

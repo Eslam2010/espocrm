@@ -1,0 +1,23 @@
+{
+    "controller": "controllers/record",
+    "boolFilterList": [
+        "onlyMy"
+    ],
+    "iconClass": "fas fa-money-check-dollar",
+    "kanbanViewMode": false,
+    "color": null,
+    "relationshipPanels": {
+        "expenseCategory": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "treasury": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "relatedExpense": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        }
+    }
+}

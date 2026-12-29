@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "expenseNumber": "رقم المصروف",
+        "expenseDate": "تاريخ المصروف",
+        "expenseDescription": "Expense description",
+        "expenseCost": "سعر الصرف",
+        "expenseCostCurrency": "سعر الصرف (Currency)",
+        "expenseCostConverted": "سعر الصرف (Converted)",
+        "paymentMethod": "طريقه الدفع",
+        "nots": "ملاحظات",
+        "expenseCategory": "تصنيف المصروف",
+        "treasury": "الخزنه",
+        "relatedExpense": "المصروف المرتبط - relatedExpense"
+    },
+    "links": {
+        "expenseCategory": "تصنيف المصروف",
+        "treasury": "الخزنه",
+        "relatedExpense": "المصروف المرتبط - relatedExpense"
+    },
+    "labels": {
+        "Create CExpense": "Create المصروفات - Expense"
+    },
+    "options": {
+        "paymentMethod": {
+            "نقدي": "نقدي",
+            "انستا باي": "انستا باي",
+            "حساب بنكي": "حساب بنكي"
+        }
+    }
+}

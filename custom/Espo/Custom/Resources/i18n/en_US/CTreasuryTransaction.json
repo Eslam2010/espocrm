@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "transactionNumber": "رقم الحركه - TransactionNumber",
+        "transactionDate": "تاريخ الحركه - TransDate",
+        "transactionType": "نوع الحركه - TransaType",
+        "amount": "مبلغ الحركة - Amount",
+        "amountCurrency": "مبلغ الحركة - Amount (Currency)",
+        "amountConverted": "مبلغ الحركة - Amount (Converted)",
+        "treasuryRecord": "الخزنه - treasury",
+        "relatedExpense": "المصروف المرتبط - relatedExpense",
+        "referenceNumber": "رقم المرجع - ReferenceNumber",
+        "status": "حالة الحركة - Status",
+        "approvedAt": "تاريخ الاعتماد - ApprovedAt",
+        "transactionNotes": "ملاحظات الحركة - TransactionNotes"
+    },
+    "links": {
+        "treasuryRecord": "الخزنه - treasury",
+        "relatedExpense": "المصروف المرتبط - relatedExpense"
+    },
+    "labels": {
+        "Create CTreasuryTransaction": "Create حركه الخزنه - TreasuryTransaction"
+    },
+    "options": {
+        "transactionType": {
+            "Opening Balance": "Opening Balance",
+            "Income": "Income",
+            "Expense": "Expense",
+            "Transfer In": "Transfer In",
+            "Transfer Out": "Transfer Out",
+            "Adjustment In": "Adjustment In",
+            "Adjustment Out": "Adjustment Out"
+        },
+        "status": {
+            "Draft": "Draft",
+            "Approved": "Approved",
+            "Cancelled": "Cancelled"
+        }
+    }
+}

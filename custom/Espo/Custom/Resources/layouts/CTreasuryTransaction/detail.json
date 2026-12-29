@@ -1,0 +1,56 @@
+[
+    {
+        "rows": [
+            [
+                {
+                    "name": "name"
+                },
+                {
+                    "name": "treasuryRecord"
+                }
+            ],
+            [
+                {
+                    "name": "relatedExpense"
+                },
+                {
+                    "name": "transactionDate"
+                }
+            ],
+            [
+                {
+                    "name": "transactionNumber"
+                },
+                {
+                    "name": "amount"
+                }
+            ],
+            [
+                {
+                    "name": "approvedAt"
+                },
+                {
+                    "name": "referenceNumber"
+                }
+            ],
+            [
+                {
+                    "name": "transactionType"
+                },
+                {
+                    "name": "amountConverted"
+                }
+            ],
+            [
+                {
+                    "name": "status"
+                },
+                {
+                    "name": "transactionNotes"
+                }
+            ]
+        ],
+        "style": "default",
+        "label": "Overview"
+    }
+]

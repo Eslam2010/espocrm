@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "CProduct": "Product",
+        "CExpenseCategory": "تصنيف المصروف - ExpenseCat",
+        "CExpense": "المصروفات - Expense",
+        "CTreasury": "الخزنه - Treasuries",
+        "CTreasuryTransaction": "حركه الخزنه - TreasuryTransaction"
+    },
+    "scopeNamesPlural": {
+        "CProduct": "Products",
+        "CExpenseCategory": "تصنيف المصروف - ExpenseCat",
+        "CExpense": "المصروفات - Expense",
+        "CTreasury": "الخزنه - Treasuries",
+        "CTreasuryTransaction": "حركه الخزنه - TreasuryTransaction"
+    }
+}
